@@ -167,7 +167,7 @@ $totalResolved= count(array_filter($myItems, fn($i) => $i['status'] === 'resolve
                 <table>
                     <thead>
                         <tr>
-                            <th>Item</th>
+                            <th>Items names</th>
                             <th>Type</th>
                             <th>Status</th>
                             <th>Claims</th>
@@ -263,7 +263,7 @@ $totalResolved= count(array_filter($myItems, fn($i) => $i['status'] === 'resolve
                 <table>
                     <thead>
                         <tr>
-                            <th>Item</th>
+                            <th>Items names</th>
                             <th>Type</th>
                             <th>Item Status</th>
                             <th>Claim Status</th>
